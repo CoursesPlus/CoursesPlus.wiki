@@ -1,1 +1,1 @@
-For information on the Open Beta, please visit <http://coursesplus.github.io/beta>.
+For information on how to download, transfer data to, and use the Open Beta, please visit <http://coursesplus.github.io/beta>.
