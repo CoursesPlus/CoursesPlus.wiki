@@ -1,0 +1,1 @@
+For information on the Open Beta, please visit <http://coursesplus.github.io/beta>.
